@@ -1,0 +1,14 @@
+# Python garbage
+__pycache__/
+*.py[cod]
+
+# Environment
+.venv/
+venv/
+env/
+
+# Mac system files
+.DS_Store
+
+# VS Code settings
+.vscode/
